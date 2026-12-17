@@ -6,7 +6,37 @@
 </p>
 
 
+
 # n8n + Playwright: WordPress → Facebook Groups Automation
+
+
+
+
+
+## 💻 Tech Stack
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n"/>
+  <img src="https://skillicons.dev/icons?i=docker,nodejs,js,wordpress,git,github" height="48" alt="Tech Stack"/>
+  <img src="https://cdn.simpleicons.org/express/FFFFFF" height="48" alt="Express"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" height="48" alt="Playwright"/>
+  <img src="https://cdn.simpleicons.org/googlesheets/34A853" height="48" alt="Google Sheets"/>
+  <img src="https://cdn.simpleicons.org/telegram/26A5E4" height="48" alt="Telegram"/>
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 A portfolio project that shows how to chain **n8n**, **REST APIs**, **Google Sheets** and
 **Node.js / Playwright bots running on separate ports** into a single automated pipeline.
