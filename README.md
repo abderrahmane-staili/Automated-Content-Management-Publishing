@@ -1,5 +1,11 @@
 **English** | [العربية](README.ar.md)
 
+
+<p align="center">
+  <img src="docs/images/Gemini.png" width="300" alt="Gemini"/>
+</p>
+
+
 # n8n + Playwright: WordPress → Facebook Groups Automation
 
 A portfolio project that shows how to chain **n8n**, **REST APIs**, **Google Sheets** and
