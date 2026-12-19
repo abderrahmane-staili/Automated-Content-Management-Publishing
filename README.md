@@ -1,6 +1,4 @@
 **English** | [العربية](README.ar.md)
-
-
 <p align="center">
   <img src="docs/images/Gemini.png" width="300" alt="Gemini"/>
 </p>
